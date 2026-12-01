@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>윤이나는창 | 구미 아파트 유리창 청소 · 외창·창틀·방충망</title>
+<meta name="description" content="700가구 이상 청소 경험. 구미 아파트 유리창 청소는 대표가 직접 방문해 외창·창틀·방충망까지 시공합니다. 하루 한 집만 예약받습니다. 0507-1387-3332">
+<meta name="theme-color" content="#0e64c8">
+<meta property="og:title" content="윤이나는창 | 구미 아파트 유리창 청소">
+<meta property="og:description" content="700가구 이상 청소 경험. 대표가 직접 방문해 외창·창틀·방충망까지 시공합니다.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e64c8'/%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'%3E%3Crect x='14' y='14' width='36' height='36' rx='3'/%3E%3Cpath d='M32 14v36M14 32h36'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+/* ── 웹폰트 (Pretendard, 로컬) ───────────────────────────── */
+@font-face{
+  font-family:'Pretendard Variable';
+  src:url('assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+  font-weight:45 920;
+  font-style:normal;
+  font-display:swap;
+}
+
+/* ── 디자인 토큰 ───────────────────────────────────────── */
+:root{
+  --ink:#0c1a2b;
+  --ink-soft:#3d5266;
+  --ink-mute:#6b7f92;
+  --sky:#0e64c8;
+  --sky-deep:#0a4a96;
+  --aqua:#57c8f4;
+  --ice:#eef7fe;
+  --ice-2:#f7fbfe;
+  --line:#dce9f4;
+  --line-soft:#eaf2f9;
+  --white:#ffffff;
+  --radius-l:26px;
+  --radius-m:18px;
+  --radius-s:12px;
+  --shadow-s:0 1px 2px rgba(12,26,43,.04), 0 6px 18px rgba(12,26,43,.05);
+  --shadow-m:0 2px 6px rgba(12,26,43,.05), 0 18px 40px rgba(12,26,43,.08);
+  --shadow-l:0 4px 12px rgba(12,26,43,.06), 0 30px 70px rgba(12,26,43,.12);
+  --wrap:1180px;
+  --font:'Pretendard Variable','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  font-size:17px;
+  line-height:1.72;
+  color:var(--ink);
+  background:var(--white);
+  letter-spacing:-.012em;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:-.035em;font-weight:750;text-wrap:balance}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 32px}
+
+/* ── 공통 요소 ─────────────────────────────────────────── */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13.5px;font-weight:700;letter-spacing:.02em;
+  color:var(--sky);
+  background:var(--ice);
+  border:1px solid #d5e9fb;
+  padding:7px 14px;border-radius:999px;
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 3px rgba(87,200,244,.22)}
+
+.sec{padding:112px 0}
+.sec--tint{background:
+  radial-gradient(1100px 420px at 12% -8%, #eaf6ff 0%, rgba(234,246,255,0) 62%),
+  linear-gradient(180deg,#f8fcff 0%, #ffffff 88%);
+  border-top:1px solid var(--line-soft);
+}
+.sec-head{max-width:720px}
+.sec-head h2{font-size:clamp(27px,3.4vw,42px);margin-top:18px}
+.sec-head h2 em{font-style:normal;color:var(--sky);position:relative;white-space:nowrap}
+.sec-head p.lead{margin-top:16px;color:var(--ink-soft);font-size:17.5px;line-height:1.78}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:16px 26px;border-radius:14px;
+  font-weight:700;font-size:16.5px;letter-spacing:-.02em;
+  border:1px solid transparent;
+  transition:transform .18s ease, box-shadow .22s ease, background .2s ease, color .2s ease;
+  white-space:nowrap;
+}
+.btn svg{flex:0 0 auto}
+.btn--primary{
+  background:linear-gradient(180deg,#1175e4 0%, #0a55ac 100%);
+  color:#fff;
+  box-shadow:0 10px 24px rgba(14,100,200,.28), inset 0 1px 0 rgba(255,255,255,.28);
+}
+.btn--primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(14,100,200,.34), inset 0 1px 0 rgba(255,255,255,.28)}
+.btn--ghost{
+  background:#fff;color:var(--ink);border-color:var(--line);
+  box-shadow:var(--shadow-s);
+}
+.btn--ghost:hover{transform:translateY(-2px);border-color:#bfdcf5;box-shadow:var(--shadow-m)}
+.btn--light{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.34);backdrop-filter:blur(8px)}
+.btn--light:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn--white{background:#fff;color:var(--sky-deep);box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.btn--white:hover{transform:translateY(-2px)}
+
+/* ── 헤더 ─────────────────────────────────────────────── */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.72);
+  backdrop-filter:saturate(180%) blur(14px);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid rgba(220,233,244,.9);
+}
+.header.scrolled{box-shadow:0 8px 26px rgba(12,26,43,.07)}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  height:74px;max-width:var(--wrap);margin:0 auto;padding:0 32px;
+}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19.5px;letter-spacing:-.04em}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(150deg,#3ec0f0 0%, #1175e4 55%, #0a4a96 100%);
+  display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(14,100,200,.28), inset 0 1px 0 rgba(255,255,255,.35);
+}
+.brand-mark svg{width:20px;height:20px}
+.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--ink-mute);letter-spacing:0;line-height:1.2;margin-top:1px}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:9px 13px;border-radius:10px;font-size:15px;font-weight:600;color:var(--ink-soft);
+  transition:background .18s, color .18s;
+}
+.nav a:hover{background:var(--ice);color:var(--sky-deep)}
+.header-cta{display:flex;align-items:center;gap:10px}
+.header-phone{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 18px;border-radius:12px;font-weight:750;font-size:15.5px;
+  color:#fff;background:linear-gradient(180deg,#1175e4,#0a55ac);
+  box-shadow:0 8px 18px rgba(14,100,200,.26);
+  transition:transform .18s ease;
+}
+.header-phone:hover{transform:translateY(-1px)}
+
+/* ── 히어로 ───────────────────────────────────────────── */
+.hero{
+  position:relative;overflow:hidden;
+  padding:78px 0 92px;
+  background:
+    radial-gradient(900px 520px at 88% 8%, #dff2ff 0%, rgba(223,242,255,0) 66%),
+    radial-gradient(760px 460px at 6% 92%, #eef8ff 0%, rgba(238,248,255,0) 70%),
+    linear-gradient(180deg,#fbfdff 0%, #ffffff 100%);
+}
+.hero::after{ /* 유리 반사광 */
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(104deg, rgba(255,255,255,0) 42%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 58%);
+  mix-blend-mode:screen;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:58px;align-items:center;
+}
+.hero h1{
+  font-size:clamp(29px,3.55vw,50px);
+  font-weight:820;letter-spacing:-.05em;line-height:1.22;
+  margin-top:22px;
+  text-wrap:pretty;
+}
+.hero h1 .hl{
+  position:relative;
+  background:linear-gradient(180deg,rgba(87,200,244,0) 76%, rgba(87,200,244,.42) 76%);
+  padding-bottom:2px;
+}
+.hero h1 .num{color:var(--sky);white-space:nowrap}
+.hero-sub{
+  margin-top:22px;max-width:520px;
+  font-size:18px;line-height:1.8;color:var(--ink-soft);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-actions .btn{padding:17px 26px}
+.hero-meta{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin-top:26px;font-size:14px;color:var(--ink-mute);
+}
+.hero-meta b{color:var(--ink);font-weight:700}
+
+.hero-visual{position:relative}
+.hero-visual .frame{
+  position:relative;border-radius:30px;overflow:hidden;
+  box-shadow:var(--shadow-l);
+  border:1px solid rgba(255,255,255,.9);
+  background:#dfeefb;
+  aspect-ratio:1/1;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;object-position:52% 46%}
+.hero-visual .frame::after{
+  content:"";position:absolute;inset:0;border-radius:30px;
+  border:1px solid rgba(12,26,43,.06);
+  box-shadow:inset 0 0 60px rgba(255,255,255,.28);
+  pointer-events:none;
+}
+.hero-badge{
+  position:absolute;left:-22px;bottom:34px;
+  display:flex;align-items:center;gap:13px;
+  padding:15px 20px;border-radius:18px;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border:1px solid #e6f2fc;
+  box-shadow:var(--shadow-m);
+}
+.hero-badge .k{font-size:27px;font-weight:820;letter-spacing:-.04em;color:var(--sky);line-height:1}
+.hero-badge .v{font-size:13.5px;font-weight:650;color:var(--ink-soft);line-height:1.35}
+
+/* ── 신뢰 스트립 ──────────────────────────────────────── */
+.strip{
+  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  background:linear-gradient(180deg,#ffffff, #f9fcff);
+}
+.strip ul{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  max-width:var(--wrap);margin:0 auto;padding:0 32px;
+}
+.strip li{
+  display:flex;align-items:center;gap:11px;
+  padding:26px 18px;font-size:15px;font-weight:650;color:var(--ink-soft);
+  border-left:1px solid var(--line-soft);
+}
+.strip li:first-child{border-left:0;padding-left:0}
+.strip li svg{flex:0 0 auto;color:var(--sky)}
+
+/* ── 강점 ─────────────────────────────────────────────── */
+.cards{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:52px;
+}
+.card{
+  position:relative;padding:34px 32px 32px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-l);
+  box-shadow:var(--shadow-s);
+  transition:transform .22s ease, box-shadow .26s ease, border-color .22s ease;
+  overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(420px 180px at 100% 0%, rgba(214,240,255,.6), rgba(214,240,255,0) 70%);
+  opacity:0;transition:opacity .26s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-m);border-color:#c9e2f6}
+.card:hover::before{opacity:1}
+.card .no{
+  font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--sky);
+  opacity:.85;
+}
+.card h3{font-size:22px;margin-top:12px;letter-spacing:-.04em}
+.card p{margin-top:12px;color:var(--ink-soft);font-size:16px;line-height:1.78}
+.card .ico{
+  position:absolute;right:28px;top:28px;color:#cfe6f8;
+}
+.card .ico svg{width:34px;height:34px}
+
+/* ── 전후 갤러리 ──────────────────────────────────────── */
+.gal{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:54px;
+}
+.ba{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-l);
+  overflow:hidden;box-shadow:var(--shadow-s);
+  transition:transform .22s ease, box-shadow .26s ease;
+}
+.ba:hover{transform:translateY(-4px);box-shadow:var(--shadow-m)}
+.ba-imgs{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line-soft)}
+.ba-imgs figure{margin:0;position:relative;overflow:hidden;background:#e9f2f9}
+.ba-imgs img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.ba:hover .ba-imgs img{transform:scale(1.035)}
+.ba-imgs .tag{
+  position:absolute;left:10px;top:10px;z-index:1;
+  padding:5px 11px;border-radius:999px;
+  font-size:11.5px;font-weight:750;letter-spacing:.02em;color:#fff;
+  backdrop-filter:blur(6px);
+}
+.ba-imgs .tag--before{background:rgba(9,23,38,.58)}
+.ba-imgs .tag--after{background:linear-gradient(180deg,rgba(23,124,232,.96),rgba(10,85,172,.96));box-shadow:0 4px 12px rgba(14,100,200,.35)}
+.ba-imgs .tagline{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:8px 12px;font-size:12px;font-weight:750;color:#fff;letter-spacing:.02em;
+  background:linear-gradient(180deg, rgba(8,22,36,0), rgba(8,22,36,.62));
+}
+.ba figcaption{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:16px 20px;font-size:15px;font-weight:700;
+}
+.ba figcaption span{color:var(--ink-mute);font-weight:600;font-size:13.5px}
+.gal-note{
+  display:flex;align-items:center;gap:10px;
+  margin-top:26px;font-size:14px;color:var(--ink-mute);
+}
+
+/* ── 작업 영상(GIF) ──────────────────────────────────── */
+.motion{
+  display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:52px;
+}
+.motion figure{
+  margin:0;border-radius:var(--radius-l);overflow:hidden;
+  border:1px solid var(--line);background:#0b1a2a;box-shadow:var(--shadow-m);
+}
+.motion img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.motion figcaption{
+  padding:15px 20px;background:#fff;border-top:1px solid var(--line-soft);
+  font-size:14.5px;font-weight:650;color:var(--ink-soft);
+}
+.motion figcaption b{color:var(--ink);font-weight:750;margin-right:6px}
+
+/* ── 서비스 지역 ──────────────────────────────────────── */
+.area-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:start;margin-top:22px}
+.region{margin-top:34px}
+.region h3{font-size:16px;font-weight:750;color:var(--ink);display:flex;align-items:center;gap:9px}
+.region h3::before{content:"";width:5px;height:16px;border-radius:3px;background:var(--aqua)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{
+  padding:8px 14px;border-radius:999px;font-size:14.5px;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+}
+.chip--on{background:var(--ice);border-color:#cde6fa;color:var(--sky-deep);font-weight:700}
+.area-panel{
+  padding:34px;border-radius:var(--radius-l);
+  background:linear-gradient(170deg,#f4fbff 0%, #ffffff 55%);
+  border:1px solid var(--line);box-shadow:var(--shadow-s);
+}
+.area-panel h3{font-size:18px}
+.area-panel .list{margin-top:16px;display:grid;gap:12px}
+.area-panel .list li{
+  display:flex;gap:10px;font-size:14.8px;color:var(--ink-soft);line-height:1.7;
+}
+.area-panel .list li svg{flex:0 0 auto;margin-top:4px;color:var(--sky)}
+.area-panel .foot{
+  margin-top:22px;padding-top:20px;border-top:1px dashed var(--line);
+  font-size:14px;color:var(--ink-mute);
+}
+
+/* ── 이용 절차 ────────────────────────────────────────── */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px;position:relative}
+.step{
+  position:relative;padding:34px 30px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-l);
+  box-shadow:var(--shadow-s);
+}
+.step .n{
+  display:grid;place-items:center;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(150deg,#e8f6ff,#d3ecff);
+  color:var(--sky-deep);font-weight:820;font-size:17px;letter-spacing:-.02em;
+  border:1px solid #cbe6fa;
+}
+.step h3{font-size:20px;margin-top:18px}
+.step p{margin-top:10px;font-size:15.5px;color:var(--ink-soft);line-height:1.78}
+.step .t{
+  position:absolute;right:26px;top:34px;font-size:12px;font-weight:750;letter-spacing:.06em;color:#a9c6dd;
+}
+
+/* ── 문의 배너 ────────────────────────────────────────── */
+.cta{
+  position:relative;overflow:hidden;border-radius:34px;
+  padding:64px 56px;
+  background:
+    radial-gradient(700px 320px at 88% 0%, rgba(87,200,244,.42), rgba(87,200,244,0) 62%),
+    linear-gradient(140deg,#0a3565 0%, #0a4a96 46%, #0e64c8 100%);
+  color:#fff;box-shadow:0 30px 70px rgba(10,53,101,.28);
+}
+.cta::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(112deg, rgba(255,255,255,0) 46%, rgba(255,255,255,.10) 50%, rgba(255,255,255,0) 54%),
+    linear-gradient(112deg, rgba(255,255,255,0) 60%, rgba(255,255,255,.07) 63%, rgba(255,255,255,0) 66%);
+}
+.cta-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.cta .eyebrow{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#dff2ff}
+.cta h2{font-size:clamp(26px,3.1vw,38px);margin-top:18px;letter-spacing:-.04em}
+.cta p{margin-top:14px;color:#cfe4f8;font-size:16.5px;line-height:1.78;max-width:440px}
+.cta-side{display:grid;gap:14px;justify-items:stretch}
+.cta-phone{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  padding:22px 26px;border-radius:20px;
+  background:#fff;color:var(--sky-deep);
+  font-size:clamp(22px,2.4vw,29px);font-weight:820;letter-spacing:-.02em;
+  box-shadow:0 16px 34px rgba(0,0,0,.22);
+  transition:transform .18s ease;
+}
+.cta-phone:hover{transform:translateY(-2px)}
+.cta-phone small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:#5b80a6}
+.cta-links{display:flex;gap:12px}
+.cta-links .btn{flex:1;padding:14px 18px;font-size:15px}
+.cta-note{margin-top:2px;text-align:center;font-size:13px;color:#a9c9e6;letter-spacing:-.01em}
+
+/* ── 푸터 ─────────────────────────────────────────────── */
+.footer{padding:64px 0 40px;margin-top:96px;border-top:1px solid var(--line);background:#fbfdff}
+.footer-grid{display:grid;grid-template-columns:1.4fr .6fr .6fr;gap:40px}
+.footer .brand{font-size:18px}
+.footer-info{margin-top:20px;font-size:14.5px;color:var(--ink-mute);line-height:2}
+.footer-info b{color:var(--ink-soft);font-weight:700}
+.footer h4{font-size:13px;font-weight:800;letter-spacing:.1em;color:#93abbd}
+.footer-links{margin-top:14px;display:grid;gap:10px;font-size:15px;font-weight:600;color:var(--ink-soft)}
+.footer-links a:hover{color:var(--sky)}
+.footer-bottom{
+  margin-top:44px;padding-top:22px;border-top:1px solid var(--line-soft);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:13px;color:#93abbd;
+}
+
+/* ── 모바일 하단 고정 바 ───────────────────────────────── */
+.mobile-bar{display:none}
+
+/* ── 반응형 ───────────────────────────────────────────── */
+@media (max-width:1080px){
+  .wrap{padding:0 24px}
+  .header-inner{padding:0 24px;height:68px}
+  .nav{display:none}
+  .hero-grid{gap:44px}
+  .strip ul{padding:0 24px}
+  .strip li{font-size:14px;padding:22px 12px}
+  .cta{padding:52px 40px;border-radius:28px}
+  .footer-grid{grid-template-columns:1.2fr .8fr}
+  .footer-grid > div:last-child{grid-column:2}
+}
+@media (max-width:860px){
+  .sec{padding:76px 0}
+  .hero{padding:48px 0 64px}
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .hero-visual{order:-1}
+  .hero-visual .frame{aspect-ratio:4/3;border-radius:24px}
+  .hero-visual .frame::after{border-radius:24px}
+  .hero-badge{left:auto;right:14px;bottom:14px;padding:12px 16px;gap:10px;border-radius:14px}
+  .hero-badge .k{font-size:22px}
+  .hero h1{font-size:clamp(30px,7.6vw,42px)}
+  .hero-sub{font-size:16.5px}
+  .cards{grid-template-columns:1fr;gap:16px}
+  .gal{grid-template-columns:1fr;gap:20px}
+  .motion{grid-template-columns:1fr;gap:20px}
+  .steps{grid-template-columns:1fr;gap:16px}
+  .area-grid{grid-template-columns:1fr;gap:34px}
+  .cta{padding:40px 26px;border-radius:26px}
+  .cta-inner{grid-template-columns:1fr;gap:28px}
+  .footer{margin-top:64px;padding:48px 0 104px}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+  .footer-grid > div:last-child{grid-column:auto}
+  .strip ul{grid-template-columns:1fr 1fr;padding:0 24px}
+  .strip li{border-left:0;padding:16px 0;border-bottom:1px solid var(--line-soft)}
+  .strip li:nth-child(odd){padding-right:12px}
+  .mobile-bar{display:grid}
+}
+@media (max-width:560px){
+  :root{--radius-l:22px}
+  .wrap{padding:0 18px}
+  .sec{padding:64px 0}
+  .header-inner{padding:0 18px}
+  .header-phone{padding:10px 14px;font-size:14.5px}
+  .brand{font-size:17.5px}
+  .brand small{font-size:10.5px}
+  .card{padding:28px 24px}
+  .card .ico{right:22px;top:24px}
+  .card .ico svg{width:28px;height:28px}
+  .ba figcaption{padding:14px 16px;font-size:14px}
+  .ba figcaption span{font-size:12.5px}
+  .area-panel{padding:26px 22px}
+  .step{padding:28px 24px}
+  .cta-links{flex-direction:column}
+  .hero-actions{gap:10px}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .footer-bottom{flex-direction:column;gap:6px}
+}
+
+/* 모바일 하단 고정 CTA */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  grid-template-columns:1.55fr 1fr;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+  box-shadow:0 -8px 26px rgba(12,26,43,.08);
+}
+.mobile-bar .btn{padding:14px 12px;font-size:15.5px;border-radius:13px}
+.mobile-bar .call{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(180deg,#1175e4,#0a55ac);color:#fff;font-weight:800;
+  border-radius:13px;box-shadow:0 8px 18px rgba(14,100,200,.3);
+}
+.mobile-bar .blog{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:750;border-radius:13px;
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- 헤더 -->
+<header class="header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="윤이나는창 홈으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.4"/><path d="M12 3.4v17.2M3.4 12h17.2"/></svg>
+      </span>
+      <span>윤이나는창<small>구미 아파트 유리창 청소</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#strength">윤이나는창의 강점</a>
+      <a href="#gallery">청소 전 · 후</a>
+      <a href="#work">작업 현장</a>
+      <a href="#area">서비스 지역</a>
+      <a href="#process">이용 절차</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:050713873332">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        0507-1387-3332
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>경북 구미 · 아파트 유리창 청소 전문</span>
+        <h1><span class="num">700가구 이상</span> 청소 경험,<br>대표가 직접 방문해 <span class="hl">시공합니다</span></h1>
+        <p class="hero-sub">
+          유리만 닦고 끝내지 않습니다. 외창과 창틀, 방충망까지 한 번에 정리하고
+          하루 한 집만 예약을 받습니다. 창이 맑아지면 집이 달라 보입니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="tel:050713873332">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            전화로 문의하기
+          </a>
+          <a class="btn btn--ghost" href="#gallery">청소 전 · 후 먼저 보기</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>0507-1387-3332</b></span>
+          <span aria-hidden="true">·</span>
+          <span>구미 · 칠곡 · 김천 · 안동 · 상주 · 대구</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="assets/img/hero-window-gumi.jpg" width="1500" height="1500"
+               alt="청소를 마친 구미 우미린센트럴파크 아파트 발코니 유리창으로 보이는 맑은 하늘과 단지 전경" fetchpriority="high">
+        </div>
+        <div class="hero-badge">
+          <span class="k">700+</span>
+          <span class="v">누적 청소 가구<br>하루 한 집 원칙</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 신뢰 스트립 -->
+  <div class="strip" aria-label="윤이나는창 핵심 안내">
+    <ul>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        대표 직접 방문 · 시공
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        외창 · 창틀 · 방충망
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        신축 유리창 하자 확인
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        이웃 피해 없는 소량 세정액
+      </li>
+    </ul>
+  </div>
+
+  <!-- 강점 -->
+  <section class="sec" id="strength">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>윤이나는창의 강점</span>
+        <h2>맡긴 창을 <em>끝까지</em> 책임지는 이유</h2>
+        <p class="lead">700가구가 넘는 아파트 창을 청소해 왔습니다. 작업은 늘 같은 사람이, 직접 합니다.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>
+          </span>
+          <span class="no">01</span>
+          <h3>대표가 직접 방문하고 직접 시공합니다</h3>
+          <p>상담 받은 그 사람이 그대로 현장에 옵니다. 이름과 얼굴을 걸고 작업하고, 과정은 유튜브로도 공개하고 있습니다.</p>
+        </article>
+
+        <article class="card">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.4"/><path d="M12 3v18M3 12h18"/></svg>
+          </span>
+          <span class="no">02</span>
+          <h3>외창 · 창틀 · 방충망까지 한 번에</h3>
+          <p>유리만 닦고 돌아서지 않습니다. 창틀 홈에 쌓인 먼지와 물때, 방충망의 이물질까지 함께 정리합니다.</p>
+        </article>
+
+        <article class="card">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></svg>
+          </span>
+          <span class="no">03</span>
+          <h3>신축 입주 전, 유리창 하자 확인</h3>
+          <p>새 아파트 유리창에 생긴 미세 흠집과 오염은 시기를 놓치면 처리하기 어렵습니다. 입주 전에 함께 확인해 드립니다.</p>
+        </article>
+
+        <article class="card">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c3.2 3.4 5 6.1 5 8.6a5 5 0 0 1-10 0c0-2.5 1.8-5.2 5-8.6z"/></svg>
+          </span>
+          <span class="no">04</span>
+          <h3>이웃 피해 없는 소량 세정액 작업</h3>
+          <p>아파트 외창 작업은 아래 세대가 신경 쓰이기 마련입니다. 세정액을 조금씩 써서 주변 피해 없이 진행합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 청소 전 · 후 -->
+  <section class="sec sec--tint" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>실제 작업 기록</span>
+        <h2>같은 창인지 <em>다시 봐도</em> 놀라운 전 · 후</h2>
+        <p class="lead">현장에서 찍은 사진을 그대로 올렸습니다. 왼쪽이 청소 전, 오른쪽이 청소 후입니다.</p>
+      </div>
+
+      <div class="gal">
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-01-woomirin-central-before.jpg" width="900" height="900" loading="lazy" alt="구미 우미린센트럴파크 거실 유리창 청소 전, 뿌옇게 낀 오염 상태"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-01-woomirin-central-after.jpg" width="900" height="900" loading="lazy" alt="구미 우미린센트럴파크 거실 유리창 청소 후, 단지가 선명하게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 우미린센트럴파크 <span>거실 창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-02-woomirin-central-before.jpg" width="900" height="900" loading="lazy" alt="구미 우미린센트럴파크 발코니 외창 청소 전, 유리에 낀 먼지와 물때"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-02-woomirin-central-after.jpg" width="900" height="900" loading="lazy" alt="구미 우미린센트럴파크 발코니 외창 청소 후, 난간 너머까지 맑게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 우미린센트럴파크 <span>발코니 외창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-03-ipark-101-before.jpg" width="900" height="900" loading="lazy" alt="구미 아이파크더샵 101동 거실 유리창 청소 전, 노을이 뿌옇게 보이는 상태"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-03-ipark-101-after.jpg" width="900" height="900" loading="lazy" alt="구미 아이파크더샵 101동 거실 유리창 청소 후, 구미 시내와 산이 선명하게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 아이파크더샵 101동 <span>거실 창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-04-ipark-101-before.jpg" width="900" height="900" loading="lazy" alt="구미 아이파크더샵 101동 유리창 청소 전, 유리가 뿌옇게 가려 도시가 흐릿하게 보이는 상태"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-04-ipark-101-after.jpg" width="900" height="900" loading="lazy" alt="구미 아이파크더샵 101동 유리창 청소 후, 도시의 간판과 지붕 색까지 또렷하게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 아이파크더샵 101동 <span>창밖 도시 뷰</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-05-woorim-105-before.jpg" width="900" height="900" loading="lazy" alt="구미 우림필유 105동 거실 창 청소 전, 유리와 창틀에 낀 먼지"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-05-woorim-105-after.jpg" width="900" height="900" loading="lazy" alt="구미 우림필유 105동 거실 창 청소 후, 마주 보는 단지가 또렷하게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 우림필유 105동 <span>거실 창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-06-hyosung3-304-before.jpg" width="900" height="900" loading="lazy" alt="칠곡 석적 효성 3단지 304동 발코니 유리창 청소 전, 비산 먼지로 뿌연 상태"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-06-hyosung3-304-after.jpg" width="900" height="900" loading="lazy" alt="칠곡 석적 효성 3단지 304동 발코니 유리창 청소 후, 산과 들판이 맑게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>칠곡 석적 효성 3단지 304동 <span>발코니 외창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-07-woorim-105-before.jpg" width="900" height="900" loading="lazy" alt="구미 우림필유 105동 외창 청소 전, 역광에 유리 오염이 보이는 상태"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-07-woorim-105-after.jpg" width="900" height="900" loading="lazy" alt="구미 우림필유 105동 외창 청소 후, 난간 너머까지 맑게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>구미 우림필유 105동 <span>외창</span></figcaption>
+        </figure>
+
+        <figure class="ba">
+          <div class="ba-imgs">
+            <figure><img src="assets/img/ba-08-hyosung3-304-before.jpg" width="900" height="900" loading="lazy" alt="칠곡 석적 효성 3단지 304동 창 청소 전, 유리에 남은 물때 자국"><span class="tag tag--before">청소 전</span></figure>
+            <figure><img src="assets/img/ba-08-hyosung3-304-after.jpg" width="900" height="900" loading="lazy" alt="칠곡 석적 효성 3단지 304동 창 청소 후, 유리 너머가 깨끗하게 보이는 상태"><span class="tag tag--after">청소 후</span></figure>
+          </div>
+          <figcaption>칠곡 석적 효성 3단지 304동 <span>창틀 · 유리</span></figcaption>
+        </figure>
+      </div>
+
+      <p class="gal-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        사진은 현장에서 촬영한 원본이며, 채널마다 사진이 겹치지 않도록 보정해 올리고 있습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- 작업 현장 -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>작업 현장</span>
+        <h2>어떻게 닦는지 <em>그대로</em> 보여드립니다</h2>
+        <p class="lead">유튜브에 올린 작업 영상에서 짧게 잘라 담았습니다. 순서와 손길을 그대로 확인해 보세요.</p>
+      </div>
+
+      <div class="motion">
+        <figure>
+          <img src="assets/img/work-1.gif" width="560" height="315" loading="lazy" alt="아파트 거실 창 밖으로 나가 유리창을 손으로 닦는 대표의 외창 작업 장면">
+          <figcaption><b>아파트 외창</b> 창 밖으로 나가 한 장씩 직접 닦습니다</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/work-4.gif" width="560" height="315" loading="lazy" alt="발코니 난간 너머로 유리창을 닦아내는 대표의 작업 장면">
+          <figcaption><b>발코니 외창</b> 난간 너머 유리와 창틀까지 마무리</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 서비스 지역 -->
+  <section class="sec sec--tint" id="area">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>서비스 지역</span>
+        <h2>구미를 중심으로 <em>가까운 지역</em>까지</h2>
+      </div>
+
+      <div class="area-grid">
+        <div>
+          <div class="region">
+            <h3>구미 (주요 활동 지역)</h3>
+            <div class="chips">
+              <span class="chip chip--on">원호동</span>
+              <span class="chip chip--on">문성동</span>
+              <span class="chip chip--on">옥계동</span>
+              <span class="chip chip--on">산동읍</span>
+              <span class="chip chip--on">공단동</span>
+              <span class="chip chip--on">송정동</span>
+              <span class="chip chip--on">혁신도시</span>
+            </div>
+          </div>
+
+          <div class="region">
+            <h3>인접 지역</h3>
+            <div class="chips">
+              <span class="chip">칠곡 석적</span>
+              <span class="chip">김천</span>
+              <span class="chip">안동</span>
+              <span class="chip">상주</span>
+              <span class="chip">대구 동구</span>
+            </div>
+          </div>
+
+          <div class="region">
+            <h3>시공한 단지</h3>
+            <div class="chips">
+              <span class="chip">우미린센트럴파크</span>
+              <span class="chip">아이파크더샵</span>
+              <span class="chip">우림필유</span>
+              <span class="chip">효성 3단지</span>
+              <span class="chip">힐스테이트</span>
+              <span class="chip">푸르지오</span>
+              <span class="chip">중흥S클래스</span>
+              <span class="chip">이편한세상</span>
+              <span class="chip">호반베르디움</span>
+              <span class="chip">세영리첼</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="area-panel">
+          <h3>이런 창을 주로 맡습니다</h3>
+          <ul class="list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              거실·발코니 큰 창, 열리는 창과 고정창
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              실제로 손이 닿지 않는 외창과 창틀 홈
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              방충망 분리 세척과 재장착
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              신축 입주 전 하자 확인이 필요한 유리창
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              오래 비워 둔 집, 이사 전후 창 청소
+            </li>
+          </ul>
+          <p class="foot">목록에 없는 지역이라도 가능한지 먼저 확인해 드립니다. 전화 한 통이면 바로 안내해 드립니다.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 이용 절차 -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>이용 절차</span>
+        <h2>문의부터 마무리까지 <em>세 단계</em></h2>
+        <p class="lead">복잡한 과정 없습니다. 전화 한 통으로 시작하고, 작업 후에는 함께 확인합니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <span class="t">STEP 1</span>
+          <span class="n">1</span>
+          <h3>전화 · 문의</h3>
+          <p>단지명과 창 종류(거실·발코니·외창), 방충망 여부를 알려주시면 안내가 빠릅니다.</p>
+        </article>
+        <article class="step">
+          <span class="t">STEP 2</span>
+          <span class="n">2</span>
+          <h3>방문 견적 · 일정</h3>
+          <p>직접 방문해 창 상태를 보고 작업 범위와 비용을 정확하게 안내해 드립니다.</p>
+        </article>
+        <article class="step">
+          <span class="t">STEP 3</span>
+          <span class="n">3</span>
+          <h3>작업 · 마무리 확인</h3>
+          <p>하루 한 집 원칙으로 예약한 날을 비워 두고 작업합니다. 끝난 뒤 함께 확인합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 문의 -->
+  <section class="wrap" id="contact" style="padding-bottom:0">
+    <div class="cta">
+      <div class="cta-inner">
+        <div>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>견적 문의</span>
+          <h2>창이 맑아지면<br>집이 달라 보입니다</h2>
+          <p>700가구 이상 청소한 경험으로, 지금 우리 집 창에 맞는 방법을 안내해 드립니다. 사진을 보시고 궁금한 점은 편하게 전화 주세요.</p>
+        </div>
+        <div class="cta-side">
+          <a class="cta-phone" href="tel:050713873332">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span>0507-1387-3332<small>윤이나는창 문의 전화</small></span>
+          </a>
+          <div class="cta-links">
+            <a class="btn btn--white" href="https://blog.naver.com/zerozero7-" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+              블로그
+            </a>
+            <a class="btn btn--light" href="https://www.youtube.com/@윤이나는창" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg>
+              유튜브
+            </a>
+          </div>
+          <p class="cta-note">비용은 방문 견적 후 정확하게 안내해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 푸터 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.4"/><path d="M12 3.4v17.2M3.4 12h17.2"/></svg>
+          </span>
+          <span>윤이나는창<small>구미 아파트 유리창 청소</small></span>
+        </div>
+        <p class="footer-info">
+          상호 <b>윤이나는창</b> · 대표 <b>윤순환</b><br>
+          경북 구미시 · 대표전화 <b>0507-1387-3332</b><br>
+          외창 · 창틀 · 방충망 청소 / 신축 유리창 하자 확인
+        </p>
+      </div>
+      <div>
+        <h4>바로가기</h4>
+        <div class="footer-links">
+          <a href="#strength">윤이나는창의 강점</a>
+          <a href="#gallery">청소 전 · 후</a>
+          <a href="#area">서비스 지역</a>
+          <a href="#process">이용 절차</a>
+        </div>
+      </div>
+      <div>
+        <h4>채널</h4>
+        <div class="footer-links">
+          <a href="https://blog.naver.com/zerozero7-" target="_blank" rel="noopener">네이버 블로그</a>
+          <a href="https://www.youtube.com/@윤이나는창" target="_blank" rel="noopener">유튜브 @윤이나는창</a>
+          <a href="tel:050713873332">전화 문의</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 윤이나는창. All rights reserved.</span>
+      <span>구미 · 칠곡 · 김천 · 안동 · 상주 · 대구</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 바 -->
+<div class="mobile-bar" role="group" aria-label="빠른 문의">
+  <a class="call" href="tel:050713873332">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    전화 상담
+  </a>
+  <a class="blog" href="https://blog.naver.com/zerozero7-" target="_blank" rel="noopener">블로그</a>
+</div>
+
+<script>
+  // 스크롤 시 헤더 그림자
+  (function(){
+    var h = document.querySelector('.header');
+    var onScroll = function(){
+      if (window.scrollY > 8) h.classList.add('scrolled');
+      else h.classList.remove('scrolled');
+    };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+</script>
+</body>
+</html>
