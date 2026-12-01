@@ -81,6 +81,7 @@ button{font-family:inherit}
 .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 3px rgba(87,200,244,.22)}
 
 .sec{padding:112px 0}
+section[id], #contact{scroll-margin-top:86px}
 .sec--tint{background:
   radial-gradient(1100px 420px at 12% -8%, #eaf6ff 0%, rgba(234,246,255,0) 62%),
   linear-gradient(180deg,#f8fcff 0%, #ffffff 88%);
@@ -647,6 +648,9 @@ body.lb-open{overflow:hidden}
 @media (max-width:860px){
   .sec--archive{padding-bottom:76px}
   .arc-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .arc-chips{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .arc-chips::-webkit-scrollbar{display:none}
+  .arc-chip{flex:0 0 auto}
   .arc-search input{padding:17px 100px 17px 50px;font-size:16.5px}
   .arc-search > svg{left:16px}
   .arc-clear{right:10px;padding:8px 12px;font-size:13.5px}
@@ -656,9 +660,9 @@ body.lb-open{overflow:hidden}
   .lb{padding:16px}
   .lb-fig{max-width:100%;border-radius:16px}
   .lb-fig img{max-height:calc(100vh - 250px)}
-  .lb-nav{top:auto;bottom:118px;width:46px;height:46px;transform:none}
-  .lb-prev{left:14px}
-  .lb-next{right:14px}
+  .lb-nav{top:50%;bottom:auto;transform:translateY(-50%);width:42px;height:42px;font-size:24px;background:rgba(10,22,34,.42)}
+  .lb-prev{left:6px}
+  .lb-next{right:6px}
   .lb-close{top:12px;right:12px;width:42px;height:42px}
 }
 @media (max-width:560px){
@@ -1220,6 +1224,10 @@ body.lb-open{overflow:hidden}
     var chipLabel = '';
     var shown = PAGE;
     var list = items.slice();
+
+    if(window.matchMedia('(max-width: 560px)').matches){
+      input.placeholder = '단지 이름을 입력하세요';
+    }
 
     var CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
     function norm(s){ return (s || '').replace(/[\s·.,()\[\]]/g, '').toLowerCase(); }
