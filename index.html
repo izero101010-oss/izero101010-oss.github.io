@@ -67,6 +67,7 @@ button{font-family:inherit}
 :focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
 
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 32px}
+[hidden]{display:none !important}
 
 /* ── 공통 요소 ─────────────────────────────────────────── */
 .eyebrow{
@@ -331,6 +332,9 @@ button{font-family:inherit}
   background:#fff;border:1px solid var(--line);color:var(--ink-soft);
 }
 .chip--on{background:var(--ice);border-color:#cde6fa;color:var(--sky-deep);font-weight:700}
+.chip--link{cursor:pointer;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
+.chip--link::after{content:"↗";font-size:11px;margin-left:5px;color:#9db4c6}
+.chip--link:hover{background:var(--ice);border-color:#cde6fa;color:var(--sky-deep);transform:translateY(-1px)}
 .area-panel{
   padding:34px;border-radius:var(--radius-l);
   background:linear-gradient(170deg,#f4fbff 0%, #ffffff 55%);
@@ -498,6 +502,177 @@ button{font-family:inherit}
   background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:750;border-radius:13px;
 }
 
+/* ── 380 시공 기록 아카이브 ─────────────────────────────── */
+.sec--archive{
+  background:
+    radial-gradient(1000px 420px at 88% -12%, #e6f5ff 0%, rgba(230,245,255,0) 62%),
+    linear-gradient(180deg,#f5faff 0%, #ffffff 92%);
+  border-top:1px solid var(--line-soft);
+  padding-bottom:96px;
+}
+.arc-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.arc-stats div{
+  display:flex;align-items:baseline;gap:8px;
+  padding:11px 18px;border-radius:14px;
+  background:rgba(255,255,255,.9);border:1px solid var(--line);box-shadow:var(--shadow-s);
+}
+.arc-stats b{font-size:22px;font-weight:820;letter-spacing:-.04em;color:var(--sky-deep);line-height:1}
+.arc-stats span{font-size:13px;font-weight:650;color:var(--ink-mute)}
+
+.arc-tools{margin-top:34px}
+.arc-search{position:relative;display:flex;align-items:center}
+.arc-search > svg{position:absolute;left:20px;color:#8aa6bd;pointer-events:none}
+.arc-search input{
+  width:100%;padding:19px 118px 19px 54px;
+  border-radius:18px;border:1.5px solid var(--line);background:#fff;
+  font-family:inherit;font-size:17px;font-weight:600;letter-spacing:-.02em;color:var(--ink);
+  box-shadow:var(--shadow-s);
+  transition:border-color .18s ease, box-shadow .18s ease;
+  -webkit-appearance:none;appearance:none;
+}
+.arc-search input::placeholder{color:#9bb0c2;font-weight:500}
+.arc-search input:focus{
+  outline:none;border-color:#8cc6f2;
+  box-shadow:0 0 0 4px rgba(14,100,200,.1), var(--shadow-s);
+}
+.arc-search input::-webkit-search-cancel-button{display:none}
+.arc-clear{
+  position:absolute;right:14px;
+  display:inline-flex;align-items:center;gap:6px;
+  padding:9px 15px;border-radius:11px;border:1px solid var(--line);
+  background:#f7fbfe;color:var(--ink-soft);font-size:14px;font-weight:700;
+  cursor:pointer;transition:background .16s ease, color .16s ease;
+}
+.arc-clear:hover{background:var(--ice);color:var(--sky-deep)}
+
+.arc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.arc-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-family:inherit;font-size:14.5px;font-weight:650;cursor:pointer;
+  transition:background .16s ease, border-color .16s ease, color .16s ease, transform .16s ease;
+}
+.arc-chip:hover{background:var(--ice);border-color:#cde6fa;color:var(--sky-deep);transform:translateY(-1px)}
+.arc-chip b{font-size:11.5px;font-weight:750;color:#9db4c6}
+.arc-chip.is-on{background:linear-gradient(180deg,#1175e4,#0a55ac);border-color:transparent;color:#fff;box-shadow:0 6px 16px rgba(14,100,200,.24)}
+.arc-chip.is-on b{color:rgba(255,255,255,.72)}
+
+.arc-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  margin-top:28px;padding-bottom:14px;border-bottom:1px solid var(--line-soft);
+}
+.arc-bar p{font-size:14.5px;font-weight:700;color:var(--ink-soft)}
+.arc-bar p b{color:var(--sky-deep)}
+.arc-bar .arc-hint{font-weight:500;font-size:13.5px;color:var(--ink-mute)}
+
+.arc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.arc-card{
+  display:block;width:100%;padding:0;margin:0;
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow-s);cursor:zoom-in;text-align:left;font-family:inherit;
+  transition:transform .2s ease, box-shadow .24s ease, border-color .2s ease;
+}
+.arc-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-m);border-color:#c9e2f6}
+.arc-thumb{display:block;position:relative;aspect-ratio:4/5;background:#e9f2f9;overflow:hidden}
+.arc-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.arc-card:hover .arc-thumb img{transform:scale(1.03)}
+.arc-thumb::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(12,26,43,.04);
+}
+.arc-cap{display:flex;flex-direction:column;gap:3px;padding:12px 14px 14px}
+.arc-cap b{
+  font-size:14.5px;font-weight:750;letter-spacing:-.03em;line-height:1.34;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.arc-cap span{font-size:12.5px;font-weight:600;color:var(--ink-mute);letter-spacing:0}
+.arc-empty{
+  margin-top:26px;padding:44px 28px;border-radius:var(--radius-l);
+  border:1px dashed #c9e0f2;background:#fff;text-align:center;
+}
+.arc-empty b{display:block;font-size:18px;font-weight:750}
+.arc-empty p{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+.arc-empty .btn{margin-top:18px;padding:13px 22px;font-size:15px}
+.arc-more-wrap{display:flex;justify-content:center;margin-top:32px}
+.arc-more{padding:15px 28px;font-size:15.5px}
+.arc-more:disabled{opacity:.5;cursor:default;transform:none}
+.arc-more span{color:var(--ink-mute);font-weight:600;font-size:13.5px}
+
+/* 라이트박스 */
+.lb{
+  position:fixed;inset:0;z-index:120;
+  display:grid;place-items:center;
+  padding:24px;
+  background:rgba(7,19,32,.9);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+.lb[hidden]{display:none}
+.lb-fig{
+  margin:0;max-width:min(92vw,560px);background:#fff;border-radius:20px;overflow:hidden;
+  box-shadow:0 30px 80px rgba(0,0,0,.45);
+  display:flex;flex-direction:column;
+}
+.lb-fig img{width:100%;max-height:calc(100vh - 210px);object-fit:contain;background:#0b1a2a;display:block}
+.lb-fig figcaption{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:16px 20px;background:#fff;
+}
+.lb-txt{min-width:0}
+.lb-txt b{display:block;font-size:17px;font-weight:780;letter-spacing:-.03em}
+.lb-txt span{display:block;font-size:13px;font-weight:600;color:var(--ink-mute);margin-top:3px}
+.lb-link{padding:11px 16px;font-size:14px;white-space:nowrap}
+.lb-close{
+  position:absolute;top:18px;right:18px;z-index:2;
+  width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.12);color:#fff;font-size:26px;line-height:1;cursor:pointer;
+  display:grid;place-items:center;transition:background .16s ease;
+}
+.lb-close:hover{background:rgba(255,255,255,.24)}
+.lb-nav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:2;
+  width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.26);
+  background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer;
+  display:grid;place-items:center;transition:background .16s ease;
+}
+.lb-nav:hover{background:rgba(255,255,255,.26)}
+.lb-prev{left:24px}
+.lb-next{right:24px}
+body.lb-open{overflow:hidden}
+
+@media (max-width:1080px){
+  .arc-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+}
+@media (max-width:860px){
+  .sec--archive{padding-bottom:76px}
+  .arc-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .arc-search input{padding:17px 100px 17px 50px;font-size:16.5px}
+  .arc-search > svg{left:16px}
+  .arc-clear{right:10px;padding:8px 12px;font-size:13.5px}
+  .arc-cap{padding:10px 12px 12px}
+  .arc-cap b{font-size:13.5px}
+  .arc-cap span{font-size:11.5px}
+  .lb{padding:16px}
+  .lb-fig{max-width:100%;border-radius:16px}
+  .lb-fig img{max-height:calc(100vh - 250px)}
+  .lb-nav{top:auto;bottom:118px;width:46px;height:46px;transform:none}
+  .lb-prev{left:14px}
+  .lb-next{right:14px}
+  .lb-close{top:12px;right:12px;width:42px;height:42px}
+}
+@media (max-width:560px){
+  .arc-stats{gap:8px}
+  .arc-stats div{padding:9px 14px;border-radius:12px}
+  .arc-stats b{font-size:19px}
+  .arc-stats span{font-size:12px}
+  .arc-bar{margin-top:22px}
+  .arc-bar .arc-hint{display:none}
+  .lb-fig figcaption{padding:13px 15px;gap:10px}
+  .lb-txt b{font-size:15.5px}
+  .lb-link{padding:10px 13px;font-size:13px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none !important;animation:none !important}
@@ -518,6 +693,7 @@ button{font-family:inherit}
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#strength">윤이나는창의 강점</a>
       <a href="#gallery">청소 전 · 후</a>
+      <a href="#complex">시공 단지 380</a>
       <a href="#work">작업 현장</a>
       <a href="#area">서비스 지역</a>
       <a href="#process">이용 절차</a>
@@ -547,7 +723,7 @@ button{font-family:inherit}
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
             전화로 문의하기
           </a>
-          <a class="btn btn--ghost" href="#gallery">청소 전 · 후 먼저 보기</a>
+          <a class="btn btn--ghost" href="#complex">우리 아파트 시공 기록 찾기</a>
         </div>
         <div class="hero-meta">
           <span><b>0507-1387-3332</b></span>
@@ -722,6 +898,57 @@ button{font-family:inherit}
     </div>
   </section>
 
+  <!-- 380 시공 기록 아카이브 -->
+  <section class="sec sec--archive" id="complex">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>380건 실제 시공 기록</span>
+        <h2>우리 아파트, <em>찾아보세요</em></h2>
+        <p class="lead">구미를 비롯해 칠곡·김천·안동·상주·대구까지, 직접 다녀온 집의 정면 창을 한 장씩 모았습니다. 단지 이름을 검색하면 그 집 창이 어떻게 달라졌는지 바로 보실 수 있습니다.</p>
+      </div>
+
+      <div class="arc-stats">
+        <div><b>380</b><span>시공 기록</span></div>
+        <div><b>328</b><span>단지</span></div>
+        <div><b>2024.03</b><span>부터 지금까지</span></div>
+        <div><b>하루 한 집</b><span>직접 시공</span></div>
+      </div>
+
+      <div class="arc-tools">
+        <div class="arc-search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></svg>
+          <input id="arcQuery" type="search" inputmode="search" autocomplete="off" placeholder="단지 이름을 입력하세요 · 예) 아이파크, 우미린, ㅇㅍㅋ" aria-label="아파트 단지 이름으로 시공 기록 검색">
+          <button type="button" class="arc-clear" id="arcClear" hidden>지우기</button>
+        </div>
+        <div class="arc-chips" id="arcChips" role="group" aria-label="주요 단지 빠른 찾기"></div>
+      </div>
+
+      <div class="arc-bar">
+        <p id="arcCount" aria-live="polite">전체 380건</p>
+        <p class="arc-hint">가나다순 · 사진을 누르면 크게 볼 수 있습니다</p>
+      </div>
+
+      <div class="arc-grid" id="arcGrid"></div>
+
+      <div class="arc-empty" id="arcEmpty" hidden>
+        <b>해당 단지의 기록을 찾지 못했습니다</b>
+        <p>단지명을 조금 짧게 입력해 보시거나, 전화 주시면 바로 찾아 안내해 드립니다.</p>
+        <a class="btn btn--primary" href="tel:050713873332">0507-1387-3332 로 문의</a>
+      </div>
+
+      <div class="arc-more-wrap" id="arcMoreWrap" hidden>
+        <button type="button" class="btn btn--ghost arc-more" id="arcMore">
+          더 보기 <span id="arcMoreCount"></span>
+        </button>
+      </div>
+
+      <p class="gal-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        2024년 3월부터의 방문 기록 중 정면 콜라주를 한 장씩 추린 것입니다. 같은 단지라도 방문 날짜에 따라 사진이 다릅니다.
+      </p>
+    </div>
+  </section>
+
   <!-- 작업 현장 -->
   <section class="sec" id="work">
     <div class="wrap">
@@ -781,17 +1008,18 @@ button{font-family:inherit}
           <div class="region">
             <h3>시공한 단지</h3>
             <div class="chips">
-              <span class="chip">우미린센트럴파크</span>
-              <span class="chip">아이파크더샵</span>
-              <span class="chip">우림필유</span>
-              <span class="chip">효성 3단지</span>
-              <span class="chip">힐스테이트</span>
-              <span class="chip">푸르지오</span>
-              <span class="chip">중흥S클래스</span>
-              <span class="chip">이편한세상</span>
-              <span class="chip">호반베르디움</span>
-              <span class="chip">세영리첼</span>
+              <a class="chip chip--link" href="#complex" data-q="우미린">우미린센트럴파크</a>
+              <a class="chip chip--link" href="#complex" data-q="아이파크">아이파크더샵</a>
+              <a class="chip chip--link" href="#complex" data-q="우림필유">우림필유</a>
+              <a class="chip chip--link" href="#complex" data-q="효성">효성 3단지</a>
+              <a class="chip chip--link" href="#complex" data-q="힐스테이트">힐스테이트</a>
+              <a class="chip chip--link" href="#complex" data-q="푸르지오">푸르지오</a>
+              <a class="chip chip--link" href="#complex" data-q="중흥">중흥S클래스</a>
+              <a class="chip chip--link" href="#complex" data-q="편한세상">이편한세상</a>
+              <a class="chip chip--link" href="#complex" data-q="호반">호반베르디움</a>
+              <a class="chip chip--link" href="#complex" data-q="세영리첼">세영리첼</a>
             </div>
+            <p style="margin-top:14px;font-size:13.5px;color:var(--ink-mute)">단지를 누르면 아래 380건 기록에서 바로 찾아 드립니다.</p>
           </div>
         </div>
 
@@ -910,6 +1138,7 @@ button{font-family:inherit}
         <div class="footer-links">
           <a href="#strength">윤이나는창의 강점</a>
           <a href="#gallery">청소 전 · 후</a>
+          <a href="#complex">시공 단지 380</a>
           <a href="#area">서비스 지역</a>
           <a href="#process">이용 절차</a>
         </div>
@@ -939,6 +1168,24 @@ button{font-family:inherit}
   <a class="blog" href="https://blog.naver.com/zerozero7-" target="_blank" rel="noopener">블로그</a>
 </div>
 
+<!-- 시공 사진 라이트박스 -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="시공 사진 크게 보기" hidden>
+  <button type="button" class="lb-close" id="lbClose" aria-label="닫기">×</button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="이전 사진">‹</button>
+  <figure class="lb-fig">
+    <img id="lbImg" alt="" width="720" height="900">
+    <figcaption>
+      <div class="lb-txt">
+        <b id="lbName">—</b>
+        <span id="lbMeta">—</span>
+      </div>
+      <a class="btn btn--ghost lb-link" id="lbLink" href="#" target="_blank" rel="noopener">카페 후기 보기</a>
+    </figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="다음 사진">›</button>
+</div>
+
+<script src="assets/cafe-collages/data.js"></script>
 <script>
   // 스크롤 시 헤더 그림자
   (function(){
@@ -949,6 +1196,254 @@ button{font-family:inherit}
     };
     window.addEventListener('scroll', onScroll, {passive:true});
     onScroll();
+  })();
+
+  // ── 380 시공 기록 아카이브 ──────────────────────────────
+  (function(){
+    var data = window.YNC_ARCHIVE;
+    var grid = document.getElementById('arcGrid');
+    if(!data || !grid || !data.items) return;
+
+    var items = data.items;
+    var PAGE = 24;
+    var input = document.getElementById('arcQuery');
+    var clearBtn = document.getElementById('arcClear');
+    var chipsBox = document.getElementById('arcChips');
+    var countEl = document.getElementById('arcCount');
+    var moreWrap = document.getElementById('arcMoreWrap');
+    var moreBtn = document.getElementById('arcMore');
+    var moreNum = document.getElementById('arcMoreCount');
+    var emptyEl = document.getElementById('arcEmpty');
+
+    var query = '';
+    var chipKeys = null;
+    var chipLabel = '';
+    var shown = PAGE;
+    var list = items.slice();
+
+    var CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+    function norm(s){ return (s || '').replace(/[\s·.,()\[\]]/g, '').toLowerCase(); }
+    function chosung(s){
+      var out = '';
+      for(var i = 0; i < s.length; i++){
+        var c = s.charCodeAt(i);
+        if(c >= 0xAC00 && c <= 0xD7A3) out += CHO[Math.floor((c - 0xAC00) / 588)];
+        else if(s[i].trim()) out += s[i];
+      }
+      return out;
+    }
+    function passQuery(it){
+      var q = norm(query);
+      if(!q) return true;
+      if(norm(it.n).indexOf(q) > -1) return true;
+      if(/[ㄱ-ㅎ]/.test(query)){
+        return chosung(it.n).indexOf(query.replace(/\s/g, '')) > -1;
+      }
+      return false;
+    }
+    function passChip(it){
+      if(!chipKeys) return true;
+      for(var i = 0; i < chipKeys.length; i++){
+        if(it.n.indexOf(chipKeys[i]) > -1) return true;
+      }
+      return false;
+    }
+    function fmtDate(d){
+      if(!d) return '';
+      var p = d.split('-');
+      return p.length === 3 ? p[0] + '.' + p[1] + '.' + p[2] : d;
+    }
+
+    var chipEls = [];
+    function makeChip(label, count, keys){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'arc-chip';
+      b.appendChild(document.createTextNode(label));
+      if(count){
+        var n = document.createElement('b');
+        n.textContent = count;
+        b.appendChild(n);
+      }
+      b.addEventListener('click', function(){
+        if(chipKeys === keys){ chipKeys = null; chipLabel = ''; }
+        else { chipKeys = keys; chipLabel = label; }
+        syncChips();
+        apply();
+      });
+      chipEls.push({el:b, keys:keys});
+      return b;
+    }
+    if(chipsBox && data.chips){
+      chipsBox.appendChild(makeChip('전체', items.length, null));
+      data.chips.forEach(function(c){ chipsBox.appendChild(makeChip(c.label, c.count, c.keys)); });
+    }
+    function syncChips(){
+      chipEls.forEach(function(c){ c.el.classList.toggle('is-on', c.keys === chipKeys); });
+    }
+    syncChips();
+
+    function makeCard(it){
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'arc-card';
+      card.setAttribute('aria-label', it.n + ' 유리창 청소 전·후 사진 크게 보기');
+
+      var thumb = document.createElement('span');
+      thumb.className = 'arc-thumb';
+      var img = document.createElement('img');
+      img.src = it.f;
+      img.alt = it.n + ' 정면 유리창 청소 전·후 콜라주';
+      img.width = 720; img.height = 900;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      thumb.appendChild(img);
+
+      var cap = document.createElement('span');
+      cap.className = 'arc-cap';
+      var nm = document.createElement('b');
+      nm.textContent = it.n;
+      var dt = document.createElement('span');
+      dt.textContent = fmtDate(it.d);
+      cap.appendChild(nm); cap.appendChild(dt);
+
+      card.appendChild(thumb);
+      card.appendChild(cap);
+      card.addEventListener('click', function(){ openLb(it); });
+      return card;
+    }
+
+    function render(){
+      grid.textContent = '';
+      var frag = document.createDocumentFragment();
+      list.slice(0, shown).forEach(function(it){ frag.appendChild(makeCard(it)); });
+      grid.appendChild(frag);
+      grid.hidden = list.length === 0;
+      emptyEl.hidden = list.length !== 0;
+      updateMore();
+    }
+    function updateMore(){
+      moreWrap.hidden = shown >= list.length || list.length === 0;
+      moreNum.textContent = Math.min(shown, list.length) + ' / ' + list.length + '건';
+    }
+    function updateCount(){
+      var parts = [];
+      if(query.trim()) parts.push('‘' + query.trim() + '’');
+      if(chipLabel) parts.push(chipLabel);
+      var head = parts.length ? parts.join(' · ') + ' ' : '전체 ';
+      countEl.textContent = head;
+      var b = document.createElement('b');
+      b.textContent = list.length;
+      countEl.appendChild(b);
+      countEl.appendChild(document.createTextNode('건'));
+      clearBtn.hidden = !query;
+    }
+    function apply(){
+      list = items.filter(function(it){ return passChip(it) && passQuery(it); });
+      shown = PAGE;
+      render();
+      updateCount();
+    }
+    moreBtn.addEventListener('click', function(){
+      var next = list.slice(shown, shown + PAGE);
+      shown += next.length;
+      var frag = document.createDocumentFragment();
+      next.forEach(function(it){ frag.appendChild(makeCard(it)); });
+      grid.appendChild(frag);
+      updateMore();
+    });
+
+    var t = null;
+    input.addEventListener('input', function(){
+      clearTimeout(t);
+      t = setTimeout(function(){ query = input.value; apply(); }, 120);
+    });
+    clearBtn.addEventListener('click', function(){
+      input.value = ''; query = ''; apply(); input.focus();
+    });
+
+    // 라이트박스
+    var lb = document.getElementById('lb');
+    var lbImg = document.getElementById('lbImg');
+    var lbName = document.getElementById('lbName');
+    var lbMeta = document.getElementById('lbMeta');
+    var lbLink = document.getElementById('lbLink');
+    var lbPrev = document.getElementById('lbPrev');
+    var lbNext = document.getElementById('lbNext');
+    var lbClose = document.getElementById('lbClose');
+    var lbIndex = -1;
+    var lastFocus = null;
+
+    function paintLb(){
+      var it = list[lbIndex];
+      if(!it) return;
+      lbImg.src = it.f;
+      lbImg.alt = it.n + ' 정면 유리창 청소 전·후 콜라주';
+      lbName.textContent = it.n;
+      lbMeta.textContent = fmtDate(it.d) + (it.t ? ' · ' + it.t : '');
+      lbLink.href = it.u;
+      var multi = list.length > 1;
+      lbPrev.hidden = !multi;
+      lbNext.hidden = !multi;
+      [lbIndex - 1, lbIndex + 1].forEach(function(i){
+        var n = list[(i + list.length) % list.length];
+        if(n && n !== it){ var pre = new Image(); pre.src = n.f; }
+      });
+    }
+    function openLb(it){
+      lbIndex = list.indexOf(it);
+      if(lbIndex < 0) lbIndex = 0;
+      lastFocus = document.activeElement;
+      paintLb();
+      lb.hidden = false;
+      document.body.classList.add('lb-open');
+      lbClose.focus();
+    }
+    function closeLb(){
+      lb.hidden = true;
+      document.body.classList.remove('lb-open');
+      lbImg.removeAttribute('src');
+      if(lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    function stepLb(n){
+      if(!list.length) return;
+      lbIndex = (lbIndex + n + list.length) % list.length;
+      paintLb();
+    }
+    lbPrev.addEventListener('click', function(){ stepLb(-1); });
+    lbNext.addEventListener('click', function(){ stepLb(1); });
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+    document.addEventListener('keydown', function(e){
+      if(lb.hidden) return;
+      if(e.key === 'Escape') closeLb();
+      else if(e.key === 'ArrowLeft') stepLb(-1);
+      else if(e.key === 'ArrowRight') stepLb(1);
+    });
+    var sx = 0, sy = 0;
+    lb.addEventListener('touchstart', function(e){
+      if(e.touches.length !== 1) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    }, {passive:true});
+    lb.addEventListener('touchend', function(e){
+      if(!e.changedTouches.length) return;
+      var dx = e.changedTouches[0].clientX - sx;
+      var dy = e.changedTouches[0].clientY - sy;
+      if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) stepLb(dx < 0 ? 1 : -1);
+    }, {passive:true});
+
+    // 서비스 지역의 단지 칩 → 검색 연결
+    document.querySelectorAll('[data-q]').forEach(function(el){
+      el.addEventListener('click', function(){
+        input.value = el.getAttribute('data-q');
+        query = input.value;
+        chipKeys = null; chipLabel = '';
+        syncChips();
+        apply();
+      });
+    });
+
+    apply();
   })();
 </script>
 </body>
