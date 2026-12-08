@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>안동옥동호반베르디움아파트 102동 유리창 청소 (초안)</title>
+<style>
+@font-face{
+  font-family:'Pretendard Variable';
+  src:url('../../assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+  font-weight:45 920;
+  font-style:normal;
+  font-display:swap;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:#eef1f4;
+  font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  color:#2b2f36;
+  line-height:1.95;
+  letter-spacing:-0.01em;
+}
+
+/* ── 상단 툴바 ─────────────────────────────── */
+.toolbar{
+  position:sticky; top:0; z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(10px);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid #dfe4ea;
+}
+.toolbar-in{
+  max-width:820px; margin:0 auto; padding:9px 14px 10px;
+  display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+}
+.tb-label{
+  font-size:11.5px; font-weight:700; color:#0e64c8; letter-spacing:0.02em;
+  margin-right:2px; white-space:nowrap;
+}
+.btn{
+  appearance:none; border:1px solid #cfd8e3; background:#fff; color:#1d2733;
+  font-family:inherit; font-size:13px; font-weight:700; letter-spacing:-0.01em;
+  padding:8px 12px; border-radius:999px; cursor:pointer; white-space:nowrap;
+  display:inline-flex; align-items:center; gap:5px; line-height:1; text-decoration:none;
+  transition:background .12s,border-color .12s,transform .06s;
+}
+.btn:active{transform:translateY(1px)}
+.btn:hover{background:#f4f8fd; border-color:#9cc0e8}
+.btn.primary{background:#0e64c8; border-color:#0e64c8; color:#fff}
+.btn.primary:hover{background:#0a4f9f;border-color:#0a4f9f}
+.btn.ghost{background:#f7f9fc}
+.tb-hint{
+  flex:1 1 100%; font-size:11.5px; color:#6b7f92; line-height:1.6; margin:2px 0 0;
+}
+.tb-hint b{color:#3d5266;font-weight:700}
+.draft-tag{
+  font-size:10.5px; font-weight:800; color:#8a5a00; background:#fff4d6;
+  border:1px solid #f0dca8; border-radius:6px; padding:4px 7px; white-space:nowrap;
+}
+
+/* ── 본문 카드 ─────────────────────────────── */
+.wrap{max-width:820px; margin:0 auto; padding:22px 14px 60px}
+.article{
+  background:#fff; border-radius:14px; padding:30px 26px 42px;
+  box-shadow:0 2px 14px rgba(16,38,66,.07);
+}
+
+/* 제목 영역 (네이버 제목 칸) */
+.titlebox{margin:0 0 6px}
+.badge{
+  display:inline-block; font-size:12px; font-weight:700; color:#0e64c8;
+  background:#eaf3fd; border-radius:999px; padding:5px 11px; margin-bottom:14px;
+  letter-spacing:0;
+}
+h1{
+  font-size:25px; line-height:1.45; font-weight:800; color:#101820;
+  margin:0 0 10px; letter-spacing:-0.025em; word-break:keep-all;
+}
+.title-meta{font-size:12.5px; color:#8a97a6; margin:0 0 22px}
+.divider{height:1px; background:#eef1f5; border:0; margin:0 0 26px}
+
+/* 본문 요소 */
+.body p{font-size:17px; margin:0 0 20px; word-break:keep-all; overflow-wrap:anywhere}
+.body h2{
+  font-size:20px; font-weight:800; color:#101820; line-height:1.5;
+  margin:44px 0 18px; padding-left:13px; border-left:4px solid #0e64c8;
+  letter-spacing:-0.02em;
+}
+blockquote{
+  margin:34px 0; padding:22px 18px; background:#f4f9ff; border:1px solid #dbe9f9;
+  border-radius:14px; text-align:center; color:#0a4a96;
+  font-size:19px; font-weight:800; line-height:1.7; letter-spacing:0.01em;
+  word-break:keep-all;
+}
+blockquote span{display:block; font-size:15px; font-weight:700; color:#3d7cc0; margin-top:4px}
+
+/* 사진·영상 */
+figure{margin:30px 0}
+figure img,figure video{
+  display:block; width:100%; height:auto; border-radius:10px;
+  background:#f2f4f7; margin:0 auto;
+}
+figure.portrait img,figure.portrait video{width:auto; max-width:100%; max-height:620px}
+figure.portrait{text-align:center}
+figure.portrait img{margin:0 auto}
+figure.portrait video{width:auto; height:auto; max-height:600px; max-width:100%}
+figcaption{
+  font-size:13.5px; color:#6b7f92; line-height:1.7; margin-top:10px;
+  text-align:center; word-break:keep-all;
+}
+.media-bar{
+  display:flex; gap:8px; justify-content:center; align-items:center; margin-top:10px;
+}
+.dl{
+  display:inline-flex; align-items:center; gap:5px;
+  font-size:12.5px; font-weight:700; color:#0e64c8; text-decoration:none;
+  background:#eef5fd; border:1px solid #cfe2f8; border-radius:999px;
+  padding:7px 13px; line-height:1;
+}
+.dl:hover{background:#e2eefb}
+.file-name{font-size:11.5px; color:#9aa8b6; word-break:break-all; text-align:center; margin-top:6px}
+
+.tags{
+  margin:40px 0 0; font-size:15px; font-weight:700; color:#0e64c8; line-height:2.1;
+  word-break:keep-all;
+}
+.tags span{white-space:nowrap}
+.foot-note{
+  margin:34px 0 0; padding-top:18px; border-top:1px dashed #e3e8ee;
+  font-size:12.5px; color:#8a97a6; line-height:1.8;
+}
+
+/* 복사 알림 */
+.toast{
+  position:fixed; left:50%; bottom:26px; transform:translate(-50%,14px);
+  background:#101820; color:#fff; font-size:13.5px; font-weight:700;
+  padding:11px 18px; border-radius:999px; opacity:0; pointer-events:none;
+  transition:opacity .2s, transform .2s; z-index:99; max-width:86vw; text-align:center;
+}
+.toast.on{opacity:.95; transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .wrap{padding:12px 8px 44px}
+  .article{padding:22px 16px 34px; border-radius:12px}
+  h1{font-size:21px}
+  .body p{font-size:16px; margin-bottom:18px}
+  .body h2{font-size:18px; margin:34px 0 14px}
+  blockquote{font-size:17px; padding:18px 12px; margin:28px 0}
+  figure{margin:24px 0}
+  .toolbar-in{padding:8px 10px 9px; gap:6px}
+  .btn{font-size:12.5px; padding:8px 10px}
+  .tb-label{display:none}
+  .tb-hint{font-size:11px}
+}
+@media print{
+  .toolbar,.media-bar,.toast{display:none!important}
+  body{background:#fff}
+  .article{box-shadow:none;padding:0}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ 상단 툴바 (복사·저장) ══════════ -->
+<div class="toolbar">
+  <div class="toolbar-in">
+    <span class="draft-tag">초안 · noindex</span>
+    <button class="btn primary" id="copyTitle" type="button">제목 복사</button>
+    <button class="btn primary" id="copyBody" type="button">본문 글 복사</button>
+    <a class="btn ghost" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_전체자료.zip" download>전체 자료 ZIP</a>
+    <p class="tb-hint">
+      <b>제목</b>은 블로그 제목 칸에, <b>본문</b>은 사진부터 붙여 넣으세요. 사진·영상·GIF는 각 항목 아래 <b>저장</b> 버튼으로 내려받아 블로그에 올리면 됩니다.
+    </p>
+  </div>
+</div>
+
+<div class="wrap">
+<article class="article">
+
+  <!-- ══════════ 제목 (네이버 제목 칸) ══════════ -->
+  <div class="titlebox">
+    <span class="badge">아파트 유리창 청소 · 안동</span>
+    <h1 id="postTitle">안동옥동호반베르디움아파트 102동 유리창 청소, 700가구 이상 경험으로 맑게 닦아드렸습니다</h1>
+    <p class="title-meta">윤이나는창 · 0507-1387-3332 · 사진은 위가 청소 후, 아래가 청소 전</p>
+  </div>
+  <hr class="divider">
+
+  <!-- ══════════ 본문 ══════════ -->
+  <div class="body" id="postBody">
+
+    <!-- 1. 맨 위 첫 요소: 정면 거실 큰창 콜라주 (텍스트 없음) -->
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_01.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 거실 큰창 유리창 청소 전후 비교" decoding="async">
+      <figcaption>▲ 안동옥동호반베르디움아파트 102동 거실 큰창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_01.jpg" download="구미유리창청소_안동옥동호반베르디움아파트_102동_01.jpg">사진 저장</a></div>
+    </figure>
+
+    <p data-copy>700가구 이상 청소 경험있는 윤이나는창, 이번에는 안동 옥동 호반베르디움아파트 102동에 다녀왔습니다.</p>
+
+    <p data-copy>102동 한 세대만 맡아 작업했어요.<br>
+    하루에 한 집씩만 예약을 받는 덕에 창마다 시간을 두고 들여다볼 수 있었답니다.</p>
+
+    <p data-copy>창밖으로는 옥동 단지와 산이 보이는데, 유리를 통해서 보면 뿌옇기만 했어요.<br>
+    유리마다 하얀 막과 물자국이 끼어 있어서, 창을 열지 않고는 밖이 잘 보이지 않을 정도였습니다.</p>
+
+    <blockquote data-copy>0507-1387-3332<span>구미·안동 유리창 청소 윤이나는창</span></blockquote>
+
+    <h2 data-copy>거실 큰창부터 발코니 창까지, 하나씩 봤습니다</h2>
+
+    <p data-copy>이 집은 거실 큰창과 발코니 창이 여러 방향으로 나 있어서, 같은 창도 안쪽·바깥쪽·정면·옆면을 따로 봐야 했어요.<br>
+    창이 놓인 방향과 각도에 따라 손이 들어가는 방식이 달라서, 한 장씩 구도를 맞춰 닦았습니다.</p>
+
+    <figure>
+      <img src="assets/구미외창청소_안동옥동호반베르디움아파트_102동_02.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 거실 큰창 유리창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 같은 거실 큰창을 넓게 담았어요. 앞 동과 산이 유리에 비치지 않고 또렷하게 보입니다. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미외창청소_안동옥동호반베르디움아파트_102동_02.jpg" download="구미외창청소_안동옥동호반베르디움아파트_102동_02.jpg">사진 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미창문청소_안동옥동호반베르디움아파트_102동_03.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 발코니 안쪽 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 발코니 안쪽 창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미창문청소_안동옥동호반베르디움아파트_102동_03.jpg" download="구미창문청소_안동옥동호반베르디움아파트_102동_03.jpg">사진 저장</a></div>
+    </figure>
+
+    <p data-copy>창틀 레일과 방충망 틈에 쌓인 먼지도 같이 정리했습니다.<br>
+    유리만 닦으면 깨끗해 보이지만, 창틀에 먼지가 남아 있으면 금방 다시 앉더라고요.</p>
+
+    <h2 data-copy>청소 전과 후, 좌우로 나란히 놓고 봤습니다</h2>
+
+    <p data-copy>사진으로도 차이가 보이지만, 영상으로 보면 유리 표면이 어떻게 달라지는지 더 분명하게 느껴지실 거예요.<br>
+    왼쪽이 청소 전, 오른쪽이 청소 후입니다.</p>
+
+    <!-- 발코니창 좌우 비교 영상 -->
+    <figure>
+      <video controls playsinline preload="metadata" width="1474" height="1304"
+             poster="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_첫장면.jpg"
+             src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.mp4"></video>
+      <figcaption>▲ 발코니 창 전후 비교 영상이에요. 왼쪽이 청소 전, 오른쪽이 청소 후입니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.mp4" download="구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.mp4">영상 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.gif" width="820" height="726"
+           alt="안동옥동호반베르디움아파트 102동 발코니 창 유리창 청소 전후 비교 GIF" loading="lazy" decoding="async">
+      <figcaption>▲ 같은 장면을 GIF로 짧게 담았어요. 왼쪽이 청소 전, 오른쪽이 청소 후예요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_발코니창_영상.gif">GIF 저장</a></div>
+    </figure>
+
+    <h2 data-copy>거실 발코니는 폭이 넓어서</h2>
+
+    <p data-copy>거실과 이어진 발코니 창은 폭이 넓어서 한 번에 닦기보다 칸을 나눠서 작업했어요.<br>
+    창호 사이 틈에 낀 먼지까지 같이 빼내면, 창을 닫았을 때도 안이 훨씬 밝게 느껴집니다.</p>
+
+    <figure>
+      <video controls playsinline preload="metadata" width="1474" height="1304"
+             poster="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_첫장면.jpg"
+             src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.mp4"></video>
+      <figcaption>▲ 거실 발코니 창이에요. 왼쪽이 청소 전, 오른쪽이 청소 후입니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.mp4" download="구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.mp4">영상 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.gif" width="820" height="726"
+           alt="안동옥동호반베르디움아파트 102동 거실 발코니 창 청소 전후 비교 GIF" loading="lazy" decoding="async">
+      <figcaption>▲ 거실 발코니도 GIF로 담았어요. 왼쪽이 청소 전, 오른쪽이 청소 후예요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_거실발코니_영상.gif">GIF 저장</a></div>
+    </figure>
+
+    <h2 data-copy>주방창과 침실창도 같은 방식으로</h2>
+
+    <p data-copy>주방창은 싱크대 위에 붙어 있어서 물이 튀기 쉬운 자리예요.<br>
+    기름때가 얇게 앉은 유리는 세정액을 조금 묻혀 두 번에 나눠 닦습니다.</p>
+
+    <figure>
+      <video controls playsinline preload="metadata" width="1474" height="1304"
+             poster="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_첫장면.jpg"
+             src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.mp4"></video>
+      <figcaption>▲ 주방 창이에요. 왼쪽이 청소 전, 오른쪽이 청소 후입니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.mp4" download="구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.mp4">영상 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.gif" width="820" height="726"
+           alt="안동옥동호반베르디움아파트 102동 주방 창 청소 전후 비교 GIF" loading="lazy" decoding="async">
+      <figcaption>▲ 주방 창 GIF예요. 왼쪽이 청소 전, 오른쪽이 청소 후예요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_주방창_영상.gif">GIF 저장</a></div>
+    </figure>
+
+    <p data-copy>침실창은 창틀이 낮게 내려와 있어서, 앉아서 보면 유리 아랫부분이 특히 잘 보입니다.<br>
+    그 자리에 남은 물자국까지 지워야 아침에 볕이 깨끗하게 들어온답니다.</p>
+
+    <figure>
+      <video controls playsinline preload="metadata" width="1474" height="1304"
+             poster="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_첫장면.jpg"
+             src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.mp4"></video>
+      <figcaption>▲ 침실 창이에요. 왼쪽이 청소 전, 오른쪽이 청소 후입니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.mp4" download="구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.mp4">영상 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.gif" width="820" height="726"
+           alt="안동옥동호반베르디움아파트 102동 침실 창 청소 전후 비교 GIF" loading="lazy" decoding="async">
+      <figcaption>▲ 침실 창 GIF예요. 왼쪽이 청소 전, 오른쪽이 청소 후예요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_침실창_영상.gif">GIF 저장</a></div>
+    </figure>
+
+    <h2 data-copy>발코니 옆면과 난간 너머까지</h2>
+
+    <p data-copy>창이 옆으로 길게 이어진 곳은 난간 너머 유리까지 손을 뻗어야 해요.<br>
+    안전을 확인하면서 한 칸씩 옮겨가며 닦습니다.</p>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_04.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 발코니 바깥쪽 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 발코니 바깥쪽 창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_04.jpg" download="구미유리창청소_안동옥동호반베르디움아파트_102동_04.jpg">사진 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미외창청소_안동옥동호반베르디움아파트_102동_05.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 발코니 정면 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 발코니 정면 창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미외창청소_안동옥동호반베르디움아파트_102동_05.jpg" download="구미외창청소_안동옥동호반베르디움아파트_102동_05.jpg">사진 저장</a></div>
+    </figure>
+
+    <p data-copy>바깥쪽과 정면을 지나 옆면으로 가면, 같은 유리인데도 빛이 다르게 걸립니다.<br>
+    그래서 한 면을 닦고 나서 꼭 다른 각도에서 다시 확인해요.</p>
+
+    <figure>
+      <img src="assets/구미창문청소_안동옥동호반베르디움아파트_102동_06.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 발코니 옆 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 발코니 옆으로 이어진 창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미창문청소_안동옥동호반베르디움아파트_102동_06.jpg" download="구미창문청소_안동옥동호반베르디움아파트_102동_06.jpg">사진 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_07.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 발코니 난간 쪽 유리창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 난간 너머 유리도 같이 닦았어요. 아래 단지까지 맑게 내려다보입니다. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_07.jpg" download="구미유리창청소_안동옥동호반베르디움아파트_102동_07.jpg">사진 저장</a></div>
+    </figure>
+
+    <h2 data-copy>화장실 창과 작은 방 창도 빠짐없이</h2>
+
+    <p data-copy>창이 작은 곳은 금방 끝날 것 같지만, 오히려 손이 덜 들어가는 자리라 먼지가 더 오래 쌓여 있어요.<br>
+    화장실과 작은 방 창까지 마무리해야 집 전체가 개운해집니다.</p>
+
+    <figure>
+      <img src="assets/구미외창청소_안동옥동호반베르디움아파트_102동_08.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 화장실 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 화장실 창이에요. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미외창청소_안동옥동호반베르디움아파트_102동_08.jpg" download="구미외창청소_안동옥동호반베르디움아파트_102동_08.jpg">사진 저장</a></div>
+    </figure>
+
+    <figure>
+      <img src="assets/구미창문청소_안동옥동호반베르디움아파트_102동_09.jpg"
+           width="1400" height="2800" alt="안동옥동호반베르디움아파트 102동 작은 방 창 청소 전후" loading="lazy" decoding="async">
+      <figcaption>▲ 작은 방 창이에요. 앞 동 창문 하나하나가 또렷하게 보입니다. 사진 위가 청소 후, 아래가 청소 전이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미창문청소_안동옥동호반베르디움아파트_102동_09.jpg" download="구미창문청소_안동옥동호반베르디움아파트_102동_09.jpg">사진 저장</a></div>
+    </figure>
+
+    <h2 data-copy>탈거 없이, 세정액은 조금만 씁니다</h2>
+
+    <p data-copy>창을 떼어내지 않고 작업하는 이유는, 닦는 동안 창틀이 틀어지거나 실리콘이 상하지 않게 하기 위해서예요.<br>
+    창을 그대로 둔 채 유리와 창틀, 레일까지 한 번에 정리합니다.</p>
+
+    <p data-copy>세정액도 필요한 만큼만 씁니다.<br>
+    물이 아래층으로 흘러 내려가면 이웃집에 피해가 가니까요.<br>
+    그래서 관리실에 따로 알리지 않아도 되는 개별 청소가 가능하답니다.</p>
+
+    <!-- 작업 장면 GIF -->
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_작업장면.gif" width="800" height="450"
+           alt="윤이나는창 대표가 아파트 유리창을 직접 닦는 작업 장면" loading="lazy" decoding="async">
+      <figcaption>▲ 실제 작업 장면이에요. 창틀과 유리 사이를 한 칸씩 확인하며 닦습니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_작업장면.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_작업장면.gif">GIF 저장</a></div>
+    </figure>
+
+    <h2 data-copy>대표가 직접 방문합니다</h2>
+
+    <p data-copy>윤이나는창은 예약하신 집에 대표가 직접 방문해 작업합니다.<br>
+    현장에서 어떤 부분이 문제인지 제가 직접 보고 판단하려고 하거든요.</p>
+
+    <!-- 대표 얼굴 GIF -->
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_대표얼굴.gif" width="640" height="360"
+           alt="윤이나는창 대표 얼굴" loading="lazy" decoding="async">
+      <figcaption>▲ 작업 중인 대표 모습이에요.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_대표얼굴.gif" download="구미유리창청소_안동옥동호반베르디움아파트_102동_대표얼굴.gif">GIF 저장</a></div>
+    </figure>
+
+    <p data-copy>얼굴을 공개하고 유튜브도 운영하고 있어요.<br>
+    어떤 사람이 오는지, 어떤 방식으로 닦는지 미리 보고 결정하실 수 있도록요.</p>
+
+    <!-- 유튜브 채널 캡처 -->
+    <figure>
+      <img src="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_유튜브채널.jpg" width="1510" height="500"
+           alt="윤이나는창 유튜브 채널 화면 캡처" loading="lazy" decoding="async">
+      <figcaption>▲ 유튜브 @윤이나는창 채널이에요. 작업 방식과 마인드를 영상으로 먼저 확인하실 수 있답니다.</figcaption>
+      <div class="media-bar"><a class="dl" href="assets/구미유리창청소_안동옥동호반베르디움아파트_102동_유튜브채널.jpg" download="구미유리창청소_안동옥동호반베르디움아파트_102동_유튜브채널.jpg">사진 저장</a></div>
+    </figure>
+
+    <h2 data-copy>사진만 보내주시면 견적을 안내드립니다</h2>
+
+    <p data-copy>안동옥동호반베르디움아파트 102동 유리창 청소는 이렇게 마무리했습니다.<br>
+    사진만 보내주시면 방문 전에 창 형태와 개수를 보고 견적을 안내드리고, 현장에서 추가금을 요구하지 않습니다.</p>
+
+    <p data-copy>궁금한 점은 언제든 전화 주세요.<br>
+    하루 한 집만 예약받기 때문에 원하시는 날짜가 있으면 미리 연락 주시는 게 좋답니다.</p>
+
+    <blockquote data-copy>0507-1387-3332<span>사진 견적 · 일정 문의</span></blockquote>
+
+    <p class="tags" data-copy><span>#안동유리창청소</span> <span>#안동옥동유리창청소</span> <span>#안동옥동호반베르디움아파트</span> <span>#안동아파트유리창청소</span> <span>#안동외창청소</span> <span>#구미유리창청소</span> <span>#윤이나는창</span></p>
+
+  </div>
+
+  <p class="foot-note">
+    ※ 이 페이지는 대표님 확인용 초안입니다. 검색엔진에 색인되지 않도록 <code>noindex, nofollow</code>가 걸려 있고, 홈페이지 어디에도 링크하지 않았습니다.
+  </p>
+
+</article>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), t=null;
+  function show(msg){
+    toast.textContent=msg; toast.classList.add('on');
+    clearTimeout(t); t=setTimeout(function(){toast.classList.remove('on');},1800);
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='-1000px'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    var ok=false;
+    try{ ok=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copy(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ show(okMsg); },
+        function(){ show(fallbackCopy(text) ? okMsg : '복사가 막혔어요. 본문을 길게 눌러 선택해 주세요.'); });
+    } else {
+      show(fallbackCopy(text) ? okMsg : '복사가 막혔어요. 본문을 길게 눌러 선택해 주세요.');
+    }
+  }
+
+  document.getElementById('copyTitle').addEventListener('click', function(){
+    copy(document.getElementById('postTitle').innerText.trim(), '제목을 복사했어요. 블로그 제목 칸에 붙여 넣으세요.');
+  });
+
+  document.getElementById('copyBody').addEventListener('click', function(){
+    var nodes=document.querySelectorAll('#postBody [data-copy]');
+    var out=[];
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      var txt=(el.innerText||el.textContent||'').replace(/\u00a0/g,' ').replace(/[ \t]+$/gm,'').trim();
+      if(txt) out.push(txt);
+    }
+    copy(out.join('\n\n'),
+      '본문 글을 복사했어요. 사진은 ' + document.querySelectorAll('#postBody figure').length + '장, 각 항목의 저장 버튼으로 내려받으세요.');
+  });
+})();
+</script>
+</body>
+</html>
