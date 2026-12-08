@@ -122,8 +122,8 @@ a{color:var(--blue); text-decoration:none}
 
 /* 단지 헤더 */
 .hero{margin:18px 0 12px; padding:0 2px}
-.hero-top{display:flex; align-items:flex-end; gap:10px; flex-wrap:wrap}
-.hero h1{margin:0; font-size:23px; line-height:1.3; font-weight:800; letter-spacing:-0.03em; color:#0d1723}
+.hero-top{display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+.hero h1{margin:0; flex:1 1 0; min-width:0; font-size:23px; line-height:1.3; font-weight:800; letter-spacing:-0.03em; color:#0d1723; word-break:keep-all}
 .hero .rank{
   font-size:10.5px; font-weight:800; color:#0b6b52; background:#e3f6ee; border:1px solid #bfe9da;
   border-radius:6px; padding:3px 7px; letter-spacing:0; white-space:nowrap; margin-bottom:2px;
@@ -499,7 +499,7 @@ function cardHTML(it, opt){
     '<figcaption class="cap">' +
       '<span class="who">' +
         '<span class="unit">' + escapeHTML(unitOf(it)) + '</span>' +
-        '<span class="full">' + (opt.showGroup ? escapeHTML(it.base) + ' · ' : '') + escapeHTML(fileName(it)) + '</span>' +
+        '<span class="full" title="' + escapeAttr(fileName(it)) + '">' + (opt.showGroup ? escapeHTML(it.base) + ' · ' : '') + escapeHTML(fileName(it)) + '</span>' +
       '</span>' +
       '<button class="save" data-save="' + it.id + '">' + ICON_DL + '저장</button>' +
     '</figcaption>' +
