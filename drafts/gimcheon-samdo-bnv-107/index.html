@@ -421,7 +421,7 @@ figcaption{
       var txt=(el.innerText||el.textContent||'').replace(/\\u00a0/g,' ').replace(/[ \\t]+$/gm,'').trim();
       if(txt) out.push(txt);
     }
-    copy(out.join('\\n\\n'),
+    copy(out.join(String.fromCharCode(10,10)),
       '본문 글을 복사했어요. 사진은 ' + document.querySelectorAll('#postBody figure').length + '장, 각 항목의 저장 버튼으로 내려받으세요.');
   });
 })();
