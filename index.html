@@ -31,7 +31,9 @@
       "image": "https://izero101010-oss.github.io/assets/img/hero-window-gumi.jpg",
       "founder": {
         "@type": "Person",
-        "name": "윤순환"
+        "name": "윤순환",
+        "jobTitle": "대표",
+        "image": "https://izero101010-oss.github.io/assets/img/owner-yun-sunhwan.jpg"
       },
       "address": {
         "@type": "PostalAddress",
@@ -390,6 +392,40 @@ section[id], #contact{scroll-margin-top:86px}
 }
 .card .ico svg{width:34px;height:34px}
 
+/* ── 대표 소개 카드 ───────────────────────────────────── */
+.owner-card{
+  display:grid;grid-template-columns:220px minmax(0,1fr);
+  grid-template-areas:"photo head" "photo body";
+  column-gap:34px;align-items:center;
+  margin-top:44px;padding:28px 34px 28px 28px;
+  background:linear-gradient(170deg,#f4fbff 0%, #ffffff 58%);
+  border:1px solid var(--line);border-radius:var(--radius-l);
+  box-shadow:var(--shadow-s);
+}
+.owner-photo{
+  grid-area:photo;width:220px;aspect-ratio:1/1;margin:0;
+  border-radius:26px;overflow:hidden;background:var(--ice);
+  border:1px solid #d5e9fb;box-shadow:var(--shadow-m);
+}
+.owner-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.owner-head{grid-area:head;align-self:end}
+.owner-role{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:6px 12px;border-radius:999px;
+  background:var(--ice);border:1px solid #d5e9fb;
+  font-size:12.5px;font-weight:750;letter-spacing:.01em;color:var(--sky);
+}
+.owner-role::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--aqua)}
+.owner-head h3{font-size:clamp(21px,2.1vw,27px);margin-top:14px;letter-spacing:-.04em}
+.owner-body{grid-area:body;align-self:start}
+.owner-body p{margin-top:12px;color:var(--ink-soft);font-size:16px;line-height:1.78;max-width:640px}
+.owner-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.owner-facts li{
+  padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:13.5px;font-weight:650;color:var(--ink-soft);
+}
+.owner-facts li b{color:var(--sky-deep);font-weight:800;margin-right:4px}
+
 /* ── 전후 갤러리 ──────────────────────────────────────── */
 .gal{
   display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:54px;
@@ -566,6 +602,16 @@ section[id], #contact{scroll-margin-top:86px}
   .hero-badge .k{font-size:22px}
   .hero h1{font-size:clamp(30px,7.6vw,42px)}
   .hero-sub{font-size:16.5px}
+  .owner-card{
+    grid-template-columns:112px minmax(0,1fr);
+    grid-template-areas:"photo head" "body body";
+    column-gap:16px;row-gap:14px;
+    margin-top:32px;padding:20px 20px 22px;
+  }
+  .owner-photo{width:112px;border-radius:18px}
+  .owner-role{padding:5px 10px;font-size:11.5px}
+  .owner-head h3{font-size:19px;margin-top:10px}
+  .owner-body p{margin-top:0;font-size:15.5px}
   .cards{grid-template-columns:1fr;gap:16px}
   .gal{grid-template-columns:1fr;gap:20px}
   .motion{grid-template-columns:1fr;gap:20px}
@@ -589,6 +635,10 @@ section[id], #contact{scroll-margin-top:86px}
   .header-phone{padding:10px 14px;font-size:14.5px}
   .brand{font-size:17.5px}
   .brand small{font-size:10.5px}
+  .owner-card{padding:18px 16px 20px}
+  .owner-head{align-self:center}
+  .owner-facts{gap:6px}
+  .owner-facts li{font-size:12.5px;padding:6px 11px}
   .card{padding:28px 24px}
   .card .ico{right:22px;top:24px}
   .card .ico svg{width:28px;height:28px}
@@ -899,6 +949,25 @@ body.lb-open{overflow:hidden}
         <h2>맡긴 창을 <em>끝까지</em> 책임지는 이유</h2>
         <p class="lead">700가구가 넘는 아파트 창을 청소해 왔습니다. 작업은 늘 같은 사람이, 직접 합니다.</p>
       </div>
+
+      <article class="owner-card">
+        <figure class="owner-photo">
+          <img src="assets/img/owner-yun-sunhwan.jpg" width="1000" height="1000"
+               alt="구미 유리창 청소 윤이나는창 윤순환 대표" loading="lazy" decoding="async">
+        </figure>
+        <div class="owner-head">
+          <span class="owner-role">대표 소개 · 윤순환</span>
+          <h3>이름과 얼굴을 걸고,<br>대표가 직접 시공합니다</h3>
+        </div>
+        <div class="owner-body">
+          <p>구미 아파트 유리창 청소 윤이나는창을 운영하는 윤순환 대표입니다. 2023년부터 700가구가 넘는 창을 직접 청소해 왔고, 상담부터 시공까지 대표 한 사람이 책임집니다.</p>
+          <ul class="owner-facts">
+            <li><b>700가구+</b> 누적 청소 경험</li>
+            <li><b>2023년~</b> 대표 직접 시공</li>
+            <li><b>하루 한 집</b> 예약 원칙</li>
+          </ul>
+        </div>
+      </article>
 
       <div class="cards">
         <article class="card">
