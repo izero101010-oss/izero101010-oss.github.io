@@ -1429,10 +1429,21 @@ body.lb-open{overflow:hidden}
       }
       return out;
     }
+    // 복합·별칭 검색 — 단지명 그대로에는 없는 줄임말을 관련 키워드 묶음으로 찾는다 (예: 문성자이 → 문성파크자이·파크자이·문성레이크자이)
+    var ALIASES = {
+      '문성자이': ['문성파크자이', '파크자이', '문성레이크자이']
+    };
     function passQuery(it){
       var q = norm(query);
       if(!q) return true;
-      if(norm(it.n).indexOf(q) > -1) return true;
+      var n = norm(it.n);
+      var alias = Object.prototype.hasOwnProperty.call(ALIASES, q) ? ALIASES[q] : null;
+      if(alias){
+        for(var i = 0; i < alias.length; i++){
+          if(n.indexOf(norm(alias[i])) > -1) return true;
+        }
+      }
+      if(n.indexOf(q) > -1) return true;
       if(/[ㄱ-ㅎ]/.test(query)){
         return chosung(it.n).indexOf(query.replace(/\s/g, '')) > -1;
       }
@@ -1642,6 +1653,23 @@ body.lb-open{overflow:hidden}
     });
 
     apply();
+
+    // URL의 ?q= 값으로 바로 검색 (예: ?q=문성자이#complex)
+    var qParam = new URLSearchParams(location.search).get('q');
+    if(qParam && qParam.trim()){
+      input.value = qParam.trim();
+      query = input.value;
+      apply();
+      var complexSec = document.getElementById('complex');
+      if(complexSec){
+        var jump = function(){
+          try { complexSec.scrollIntoView({block: 'start', behavior: 'instant'}); }
+          catch(e){ complexSec.scrollIntoView(true); }
+        };
+        jump();
+        setTimeout(jump, 120);
+      }
+    }
   })();
 </script>
 </body>
